@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+
+.dark {
+    background: rgb(39, 38, 38);
+    color: whitesmoke;
+}
